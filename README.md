@@ -1,7 +1,5 @@
 # TAIC: Tumor-Aware Intersection Consistency 
 
-Official  implementation of "Anatomically Guided Tumor-Aware Intersection Consistency for Pseudo-Label-Free Semi-Supervised Brain Tumor Segmentation"
-
 TAIC enforces prediction consistency along the exact intersection lines shared by axial, coronal, and sagittal views. A tumor-aware weighting strategy emphasizes locations likely to contain tumor tissue, reducing the dominance of background regions during consistency learning.
 
 ---
